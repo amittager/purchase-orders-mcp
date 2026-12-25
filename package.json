@@ -1,0 +1,35 @@
+{
+  "name": "purchase-orders-mcp",
+  "version": "1.0.0",
+  "description": "Read-only MCP server over a demo purchase-orders dataset",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "demo": "npm run build && node dist/demo.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amittager/purchase-orders-mcp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/amittager/purchase-orders-mcp/issues"
+  },
+  "homepage": "https://github.com/amittager/purchase-orders-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true
+}
